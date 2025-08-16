@@ -1,0 +1,72 @@
+/* EmotionAnalyzer.css */
+
+.emotion-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100vw;
+    height: 100vh;
+  }
+  
+  .emotion-card {
+    background-color: white;
+    padding: 20px 90px;
+    border-radius: 16px;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 400px;
+    text-align: center;
+  }
+  
+  .emotion-title {
+    font-size: 24px;
+    margin-bottom: 20px;
+    color: #333;
+  }
+  
+  .emotion-textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    resize: none;
+    margin-bottom: 20px;
+    font-size: 16px;
+  }
+  
+  .emotion-button {
+    width: 100%;
+    padding: 12px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s ease;
+  }
+  
+  .emotion-button:hover {
+    background-color: #0056b3;
+  }
+  
+  .emotion-result {
+    margin-top: 20px;
+    padding: 15px;
+    background-color: #f8f9fa;
+    border-radius: 10px;
+    text-align: left;
+    font-size: 18px; /* Increase result text font size */
+  }
+  
+  .emotion-result strong {
+    font-size: 20px; /* Make the labels bold and larger */
+  }
+  
+  .emotion-result p {
+    font-size: 18px; /* Increase text size */
+  }
+  
+  .emotion-result span {
+    font-size: 40px; /* Increase emoji size */
+  }

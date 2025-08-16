@@ -1,0 +1,15 @@
+/* App.css or index.css */
+html {
+  scroll-behavior: smooth;
+}
+
+body, html, #root {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  width: 100%;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(90deg, #c1e6fc, #e1f0f9);
+  overflow-x: hidden;
+  color: #000;
+}

@@ -1,0 +1,23 @@
+.footer {
+    background-color: #0070e7;
+    color: #fff;
+    padding: 1rem 0;
+    text-align: center;
+    font-size: 0.9rem;
+  }
+  
+  .footer-extras {
+    margin-top: 0.5rem;
+    font-size: 0.85rem;
+  }
+  
+  .footer-extras a {
+    color: #ccc;
+    margin: 0 5px;
+    text-decoration: none;
+  }
+  
+  .footer-extras a:hover {
+    text-decoration: underline;
+  }
+  
